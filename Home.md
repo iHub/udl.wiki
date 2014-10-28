@@ -17,4 +17,4 @@ Disqus collection is built in Ruby on Rails using the Disqus API v3.0
 
 ### Tagging
 
-The tagging module is used to label datasets by setting a question and corresponding answers. It provides an interface for sampling data and continuously labeling the data. The code is implemented in Ruby on Rails.
+The tagging module is used to label data-sets by setting a question and corresponding answers. It provides an interface for sampling data and continuously labeling the data. The code is implemented in Ruby on Rails.
