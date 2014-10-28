@@ -4,7 +4,7 @@ The Umati Data Logger is suite of data collection and tagging libraries built in
 The code suite is grouped into two main categories:
 
 * Collection
-* Tagging
+* [Tagging](https://github.com/iHub/udl/wiki/Tagging)
 
 ### **Collection**
 
