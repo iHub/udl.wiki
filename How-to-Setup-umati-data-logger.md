@@ -1,10 +1,10 @@
-##UDL SETUP
+#UDL SETUP
 
-#REQUIREMENTS
+##REQUIREMENTS
 Ruby on Rails
 PostgreSQL
 
-SETTING UP HOST COMPUTER WITH RUBY ON RAILS
+##SETTING UP HOST COMPUTER WITH RUBY ON RAILS
 Follow this link to guide you on how to setup Ruby on Rails. https://gorails.com/setup/ubuntu/14.04
 
 Clone source code from Github from this 
@@ -27,7 +27,7 @@ bundle exec deploy:cold
 bundle exec deploy [This now pushes the code to the VM and starts all the required services the smooth running of the system]
 
 
-DATABASE
+##DATABASE
 Since UDL uses a remote database here is how to set that up
 SSH into the database VM and run the following commands in it. (ssh user@IP)
 Installing PostgreSQL
@@ -44,7 +44,7 @@ Create a database
 create database [DATABASE NAME];
 Enter your password, re-enter again to verify and press CTRL+Z or type \q to exit.
 
-Enabling Remote Connections
+##Enabling Remote Connections
 Since we need PostgreSQL server to be accessible from remote computers running the Rails application, the configuration file must be modified.
 Run the following command to edit the PostgreSQL configuration postgresql.conf using the nano text editor:
 nano /etc/postgresql/9.3/main/postgresql.conf
