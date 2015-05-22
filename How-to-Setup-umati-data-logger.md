@@ -1,8 +1,7 @@
-#UDL SETUP
 
 ##REQUIREMENTS
-Ruby on Rails
-PostgreSQL
+*Ruby on Rails
+*PostgreSQL
 
 ##SETTING UP HOST COMPUTER WITH RUBY ON RAILS
 Follow this link to guide you on how to setup Ruby on Rails. https://gorails.com/setup/ubuntu/14.04
