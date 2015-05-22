@@ -82,16 +82,16 @@ Database settings for Rails applications are kept inside the database.yml file i
 
 Once you open up this file (config/database.yml), you will see database settings divided by environment names. Since an application needs to run using the production environment, let's edit the configuration for that.
 Replace the production: YML code block with the following, changing the necessary bits to suit your own set-up configuration, e.g. the IP address etc.
-# Example:
-# production:
-#   adapter: postgresql
-#   encoding: utf8
-#   database: [database name]
-#   username: [user name]
-#   password: [password]
-#   host: [server IP address]
-#   port: [port number]
-#   pool: [connection pool]
+### Example:
+### production:
+###   adapter: postgresql
+###   encoding: utf8
+###   database: [database name]
+###   username: [user name]
+###   password: [password]
+###   host: [server IP address]
+###   port: [port number]
+###   pool: [connection pool]
 production:
   adapter: postgresql
   encoding: utf8
