@@ -1,9 +1,9 @@
 
-##REQUIREMENTS
+##Requirements
 *Ruby on Rails
 *PostgreSQL
 
-##SETTING UP HOST COMPUTER WITH RUBY ON RAILS
+##Setting Up Host Computer With Ruby On Rails
 Follow this link to guide you on how to setup Ruby on Rails. https://gorails.com/setup/ubuntu/14.04
 
 Clone source code from Github from this 
@@ -26,7 +26,7 @@ bundle exec deploy:cold
 bundle exec deploy [This now pushes the code to the VM and starts all the required services the smooth running of the system]
 
 
-##DATABASE
+##Database
 Since UDL uses a remote database here is how to set that up
 SSH into the database VM and run the following commands in it. (ssh user@IP)
 Installing PostgreSQL
